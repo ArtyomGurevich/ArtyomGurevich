@@ -1,37 +1,44 @@
-# Hi, I'm José 👋
+# José Luis Hernández Ferrando
 
-🚀 Junior+ DevOps Engineer | Cloud & Automation Enthusiast  
-🌍 Actively building a portfolio for skilled migration (Portugal, Germany, Ireland, Spain)  
-📦 Hands-on with Docker, Kafka, CI/CD, GitOps, Terraform, Kubernetes  
+**DevOps Engineer** · Proxmox & Zabbix for SMEs · Lightweight Kubernetes (K3s/MicroK8s) · CI/CD · Linux Hardening
 
----
-
-## 🔧 Skills
-- **Cloud**: AWS (SAA), Azure Fundamentals (AZ-900 prep)  
-- **DevOps**: Docker, Kubernetes basics, GitHub Actions, CI/CD pipelines  
-- **Infrastructure**: Terraform, GitOps (FluxCD, ArgoCD)  
-- **Monitoring**: Zabbix, Kafka UI  
-- **Languages**: Python, Go (learning), Bash scripting  
+Havana, Cuba (UTC−5) · Available for remote freelance projects
+📧 joseluishferrando@gmail.com · [LinkedIn](https://www.linkedin.com/in/jose-luis-hernández-ferrando-87631b3a8)
 
 ---
 
-## 📂 Featured Projects
-- [Kafka Docker Demo](https://github.com/ArtyomGurevich/kafka-docker-demo)  
-  Multi-producer/consumer stack with Docker Compose, Kafka UI, CI/CD badge, and architecture diagram.  
+## 🎯 What I do
 
-- [ResumenLaboral](https://github.com/ArtyomGurevich/ResumenLaboral)  
-  Professional summary and career overview, documenting experience and skills for recruiter visibility.  
+I help small and mid-sized teams build **reproducible infrastructure**: Proxmox VE clusters with Zabbix monitoring, lightweight Kubernetes for containerized workloads, CI/CD pipelines in GitHub Actions, and hardened Linux servers. I document everything so your team can operate it without me.
 
-*(More projects coming soon: GitOps demo, Terraform starter, Go microservice, Monitoring stack)*  
-
----
-
-## 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ArtyomGurevich&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ArtyomGurevich&layout=compact&theme=tokyonight)  
+**Services:**
+- Proxmox + Zabbix deployment for SMEs
+- Lightweight Kubernetes (K3s/MicroK8s) with observability
+- CI/CD pipelines (GitHub Actions, GitLab CI)
+- Linux hardening audits
 
 ---
 
-## 📫 Connect
-- LinkedIn: www.linkedin.com/in/jose-luis-hernández-ferrando-87631b3a8  
-- Email: joseluishferrando@gmail.com  
+## 📂 Featured projects
+
+- [kafka-docker-demo](https://github.com/ArtyomGurevich/kafka-docker-demo) — Reproducible Kafka event-streaming stack with Docker Compose and Kafka UI. Supporting skill: streaming pipelines.
+
+---
+
+## 🛠️ Stack
+
+**Cloud & IaC:** AWS (EC2, S3, IAM, VPC, CloudWatch), Terraform  
+**Containers & Orchestration:** Docker, Kubernetes (MicroK8s, K3s)  
+**CI/CD:** GitHub Actions, GitLab CI  
+**Observability:** Zabbix, Prometheus, Grafana  
+**Virtualization:** Proxmox VE, VMware  
+**Linux:** Debian/Ubuntu, SSH and firewall hardening  
+**Languages:** Bash, Python, English (C2)
+
+---
+
+## 📫 Contact
+
+- Email: joseluishferrando@gmail.com
+- LinkedIn: [jose-luis-hernández-ferrando](https://www.linkedin.com/in/jose-luis-hernández-ferrando-87631b3a8)
+- Available: 10–20 h/week, UTC−5
